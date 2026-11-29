@@ -213,3 +213,4 @@ This page lists the approved product decisions that shape development. Internal 
 | D-455 | Early glass and wrought iron: `hardGlassRecipes` is off so glass smelts in a furnace again; wrought iron in 0.0 comes from a Hot Iron Ingot (iron ingot in a furnace) hammered on the crafting grid, as in GTO. |
 | D-456 | AE2 opens in 0.2 without 0.3 machines: AE2 processors are made in the LV Assembler and the engineering print takes a diamond gem instead of a plate. |
 | D-457 | Type 0 book playable end to end per the reachability check: new bridge quests (MV and HV Steam Turbines as first power, LV Fluid Solidifier, LV Canner, More HV Machines), iron(III) chloride etchant for the phenolic board, the 0.7 entry asks for the National Dispatch Center and Type 0 ends with the Mars landing. |
+| D-458 | Two vanilla emeralds press into a flawless emerald in the LV Compressor, since GT emerald ore only spawns in the closed Nether. |
