@@ -1,5 +1,8 @@
 # Systems
 
+!!! note "Current scope"
+    The pack is currently finishing **Steam → HV**. Systems beyond HV are long-term direction.
+
 ## Resources
 
 - Resource wells with purity, found by probe and worked by miners per tier.
@@ -7,7 +10,7 @@
 - Renewables are real routes: agriculture → biomass → chemistry.
 - Mobs come only from the GTNA Industrial Slaughterhouse (LV), never from real mob farms.
 - Rare elements come only as by-products of specific lines.
-- Base chemicals have one real route each: Type Omega's plants (Bayer and Hall-Héroult for aluminium, Contact, Haber, Ostwald, diaphragm chlor-alkali, Solvay and lime kiln, Kroll, wood retort and still, catalytic dehydration). GTCEu's direct shortcuts to the same products are removed; by-products of other lines stay (D-294).
+- Base chemicals have one real route each: Type Omega's plants (Bayer and Hall-Héroult for aluminium, Contact, Haber, Ostwald, diaphragm chlor-alkali, Solvay and lime kiln, Kroll, wood retort and still, catalytic dehydration). GTCEu's direct shortcuts to the same products are removed; by-products of other lines stay.
 
 ## Farming
 
@@ -35,4 +38,4 @@
 
 ## One mode
 
-Every world plays the same balance, the former Normal (D-436): maintenance from LV, steam through pipes, the same recipes, quests and rewards. There are no world rules and no difficulty presets.
+Every world plays the same balance: maintenance from LV, steam through pipes, and the same recipes, quests and rewards. There are no world rules and no difficulty presets.

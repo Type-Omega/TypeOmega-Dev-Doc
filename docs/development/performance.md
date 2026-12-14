@@ -20,7 +20,7 @@ python3 tools/perf_bench.py my-label --runs 3 --extra DIR_WITH_CANDIDATE_JARS \
     --tick gtceu:lv_electric_furnace:2000:minecraft:raw_iron --replace gtna=path/to/gtna.jar --off gtcovers
 ```
 
-Results are appended to `~/MineProjects/GTIA-arquivo/perf/<label>.jsonl`. Profiles use JFR (`--jvm "-XX:StartFlightRecording=..."`).
+Results are appended to a local `perf/<label>.jsonl` file (outside the repository). Profiles use JFR (`--jvm "-XX:StartFlightRecording=..."`).
 
 ## Results so far (Type Omega, 129–134 mods, dedicated server)
 
