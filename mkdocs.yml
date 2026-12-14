@@ -30,7 +30,7 @@ nav:
       - AE2: systems/ae2.md
       - Kardashev Meter: systems/kardashev-meter.md
   - Governance:
-      - Decisions: governance/decisions.md
+      - Design rules: governance/decisions.md
       - Releases: governance/releases.md
   - Development:
       - Setup: development/setup.md

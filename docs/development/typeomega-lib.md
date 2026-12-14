@@ -1,6 +1,6 @@
 # TypeOmega Lib
 
-[TypeOmega Lib](https://github.com/Type-Omega/TypeOmega-Lib) (`com.typeomega:typeomega-lib`) is the shared library used across Type Omega mods. Below are the client and testing utilities added in 0.8.1–0.8.4.
+[TypeOmega Lib](https://github.com/Type-Omega/TypeOmega-Lib) (`com.typeomega:typeomega-lib`) is the shared library used across Type Omega mods. Below are its client and testing utilities.
 
 ## GTNH-Style Paginated Tooltips
 

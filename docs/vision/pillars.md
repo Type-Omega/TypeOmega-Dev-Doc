@@ -1,8 +1,11 @@
 # Design pillars
 
+!!! note "Current scope"
+    The pack is currently finishing **Steam → HV**. Everything after HV is long-term direction.
+
 Type Omega is GregTech about **building and running megafactories**, on a Kardashev-scale arc: from the first steam machine to planetary, stellar and galactic engineering. It sits between GTNH, GregTech Odyssey and GregTech Leisure: GTNH's power options and detailed tooltips, GTO's fast early game and humour, GTL's clean pack without magic, and none of the free endgame items of GTL's modified editions.
 
-## The ten pillars (D-333)
+## The ten pillars
 
 1. **Kardashev scale.** Eras are named after it; the endgame has Mega and Hyper blocks, Dyson spheres and Matrioshka brains.
 2. **Survival is never a requirement.** No dungeons, mob farming, food systems or exploration gates. Vanilla hunger.
@@ -18,7 +21,7 @@ Type Omega is GregTech about **building and running megafactories**, on a Kardas
 ## Working rules
 
 - **Grind is solved with more factory, never with more clicking.**
-- **Real chemistry, no PhD required,** as recipes in GTCEu and GTNA machines. A custom multiblock is added only when no existing machine can do the job (D-335).
+- **Real chemistry, no PhD required,** as recipes in GTCEu and GTNA machines. A custom multiblock is added only when no existing machine can do the job.
 - **Nothing skips a tier.** Shortcuts are same-tier kits and a vending machine, never free endgame items.
 - **Every quest is reachable.** A checker reads the pack's real recipes and fails the build if a quest asks for something you cannot make yet.
 

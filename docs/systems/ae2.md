@@ -1,6 +1,6 @@
 # AE2 in Type Omega
 
-Type Omega extends Applied Energistics 2 with higher-tier interfaces, faster acceleration cards and automatic pattern upload, all implemented from scratch in TypeOmega Core (D-442).
+Type Omega extends Applied Energistics 2 with higher-tier interfaces, faster acceleration cards and automatic pattern upload, all implemented from scratch in TypeOmega Core.
 
 ## Tiered ME Interfaces
 
@@ -52,4 +52,4 @@ Alongside AE2 and ExtendedAE, the pack includes:
 - **AE2 Wireless Terminals** (`applied-energistics-2-wireless-terminals`)
 - **AE2 WCWT** (`ae2-wcwt`, MIT) — the wireless crafting/work terminal used in the pack
 - **ME Placement Tool**
-- **ME Requestable Input Bus/Hatch** and the **wireless ME network** (D-442, implemented in TypeOmega Core)
+- **ME Requestable Input Bus/Hatch** and the **wireless ME network** (implemented in TypeOmega Core and GTNA)
