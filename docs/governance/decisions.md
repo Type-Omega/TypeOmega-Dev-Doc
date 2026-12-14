@@ -272,3 +272,4 @@ This page lists the approved product decisions that shape development. Internal 
 | D-543 | Chemistry becomes one tab for every tier, used as a guide: the Type 0 and per-tier chemistry chapters merge into 273 optional checkmark quests, grouped by production line. |
 | D-544 | New era banners (Steam, LV, MV, HV, EV, IV, LuV, Bees) drawn as pixel art replace the old ones above each chapter; a 16x16 era emblem taken from each banner becomes the chapter icon. |
 | D-545 | Bigger ore veins: every vein (GTCEu and Type Omega) is 50-58 blocks with 0.5 density, same vein grid; bedrock ore and fluid veins are infinite. |
+| D-546 | A public ideas repository (`TypeOmega-Ideas`) with a text-based tech tree accepts ideas that are not approved yet; approved decisions are still recorded only on this page. |
