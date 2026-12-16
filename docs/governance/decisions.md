@@ -54,12 +54,14 @@ Active design rules that guide Type Omega development, grouped by topic. Only th
 
 - **NEI Features for JEI:** EMI stays the main viewer; NEI Features for JEI (with JEI 15.59, the newest one that needs no extra library) brings GTNH-style bookmarks and crafting chains and replaces Crafting Chain (D-555, replacing D-257). Productive Bees' nests, hives and incubator are hidden in EMI, since bees live in the GT apiary.
 - **AE2 facades hidden:** facades and their recipes are hidden in EMI, as GregTech's already were (D-560).
+- **Sophisticated tanks cost plates:** bronze plates for the basic tank, copper/iron/gold/diamond plates for the upgrades (D-561).
 
 ## Quests
 
 - **Structure and size:** Quests are generated from `quests-src/` and target ~650 quests in Type 0 (`0.0`–`0.8` plus a dedicated Chemistry guide tab grouped by production line), with en_us, pt_br, and zh_cn translations.
 - **Layout and dependencies:** Chapters read top-to-bottom or follow GTO-style dependency layouts (with `Power Grid`, `Moon`, and `Fusion` as clean dependency trees). Every quest must be reachable against the pack's real recipes, checked automatically by `questgen.py check` and `layout_check.py`.
 - **Rewards and coins:** Quests grant pick-1-of-3 rewards and era-specific coins (such as Planetary Credits in Type 0) for basic same-tier convenience items—never tier-skipping items. End-of-chapter and megastructure milestones award Trofers trophies.
+- **Tools come back unbreakable:** quests that ask for a tool consume it and give the same tool back unbreakable. Ore tasks can take a tag (Item Filters), so any copper or tin ore counts (D-561).
 - **Corporate humour and planning:** Quest text pairs Monifactory-style explanations with dry corporate humour, and process-line quests include planner tips and flowcharts.
 
 ## Art
