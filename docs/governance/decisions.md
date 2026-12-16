@@ -48,10 +48,12 @@ Active design rules that guide Type Omega development, grouped by topic. Only th
   - **LV–MV:** Chlor-alkali, pig iron → arc steel, Bayer + Hall-Héroult aluminium, Contact sulfuric acid, Haber-Bosch + Ostwald nitric acid, Solvay loop, Pyrolyse Oven wood line, and electrolytic copper refining.
   - **HV–EV:** Syngas → methanol → formaldehyde → phenolic resin, Kroll titanium, borosilicate glass from boric acid, Zip-D (borane + desh) T2 rocket fuel, AOD argon-oxygen stainless steel, spodumene lithium, tungsten via ammonium paratungstate, and lunar rare earths (oxalate route).
 - **No infinite water recycling loop:** The infinite water cover cannot be recycled in the Arc Furnace or Macerator.
+- **Piston takes any stone:** the plain piston recipe uses the stone crafting tag instead of cobblestone only, like the plate pistons (D-560).
 
 ## Recipe viewer
 
 - **NEI Features for JEI:** EMI stays the main viewer; NEI Features for JEI (with JEI 15.59, the newest one that needs no extra library) brings GTNH-style bookmarks and crafting chains and replaces Crafting Chain (D-555, replacing D-257). Productive Bees' nests, hives and incubator are hidden in EMI, since bees live in the GT apiary.
+- **AE2 facades hidden:** facades and their recipes are hidden in EMI, as GregTech's already were (D-560).
 
 ## Quests
 
