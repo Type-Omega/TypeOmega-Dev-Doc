@@ -22,6 +22,7 @@ Active design rules that guide Type Omega development, grouped by topic. Only th
 - **Recipe threads and Output Boost:** Recipe threads unlock in Type I via the Thread Hatch (except Steam machines with built-in threads and the capped Universal Factory). Output Boost is available from Type 0 (2× through MV, scaling up to 32× at UHV+) and multiplies EU/t or steam cost by the boost factor.
 - **Megastructure rules:** Voltage stops at MAX; post-MAX eras use separate mechanics and resources. Every megastructure has one clear role, an exclusive condition or product, a 65,536 parallel cap, no RNG on main products, no discounts on megastructure parts, and a controller mounted on a fixed phase-1 service deck.
 - **Stars and Stellar Chamber:** Stars are team-owned data (one home star plus up to six lit by the Interstellar System Creator). Linked megastructures share the star's manipulation budget via the Stellar Chamber (or run at 25% output on the home star without one).
+- **Giant saplings (from GT Not Leisure, with permission):** a Giant Oak Sapling (4 oak saplings + bone meal) grows a 5×5 oak trunk 25–39 blocks tall; the Giant Brickuoia Sapling (7 brick blocks + Giant Oak Sapling + bone meal) grows a brick trunk 50–124 blocks tall with clay leaves. Both grow in the world.
 
 ## GTNA
 
