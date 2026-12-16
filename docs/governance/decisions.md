@@ -23,6 +23,7 @@ Active design rules that guide Type Omega development, grouped by topic. Only th
 - **Megastructure rules:** Voltage stops at MAX; post-MAX eras use separate mechanics and resources. Every megastructure has one clear role, an exclusive condition or product, a 65,536 parallel cap, no RNG on main products, no discounts on megastructure parts, and a controller mounted on a fixed phase-1 service deck.
 - **Stars and Stellar Chamber:** Stars are team-owned data (one home star plus up to six lit by the Interstellar System Creator). Linked megastructures share the star's manipulation budget via the Stellar Chamber (or run at 25% output on the home star without one).
 - **Giant saplings (from GT Not Leisure, with permission):** a Giant Oak Sapling (4 oak saplings + bone meal) grows a 5×5 oak trunk 25–39 blocks tall; the Giant Brickuoia Sapling (7 brick blocks + Giant Oak Sapling + bone meal) grows a brick trunk 50–124 blocks tall with clay leaves. Both grow in the world.
+- **Steam pipe (from GTO, with permission):** carries only steam, with no rate limit, straight to every machine on the net, and pulls steam from machines that do not output it. Recipe: steel fluid pipe, lead and zinc foils.
 
 ## GTNA
 
@@ -68,6 +69,8 @@ Active design rules that guide Type Omega development, grouped by topic. Only th
 - **Chapter banners:** Each progression chapter uses a pixel-art era banner and a 16×16 emblem icon derived from it.
 
 ## Tooling
+
+- **No KubeJS shipped, none blocked:** all content lives in Java (TypeOmega Core, GTNA). KubeJS is not part of the pack, but nothing prevents players or servers from adding it to modify the pack.
 
 - **Clean-room plain Java:** Features inspired by other packs are written from scratch in plain Java (no Kotlin, no native code).
 - **Mixins before forks:** Prefer mixins over forking upstream mods; only fork if a mixin cannot fix a blocking defect and upstream rejects the fix.
