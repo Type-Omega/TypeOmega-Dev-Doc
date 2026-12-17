@@ -77,6 +77,7 @@ Active design rules that guide Type Omega development, grouped by topic. Only th
 
 - **No KubeJS shipped, none blocked:** all content lives in Java (TypeOmega Core, GTNA). KubeJS is not part of the pack, but nothing prevents players or servers from adding it to modify the pack.
 - **Draw Molecules removed:** `moldraw` is excluded from the pack.
+- **Signature HV–IV Chemistry, Photonics, Fission & Kardashev Yield Amplifier (D-564):** implemented Option 3 across HV–IV (Fluorine/Optical Silica 5%-loss loop, `CBD-Ω`/`HOG-Ω`/`Hypergolic-IV` fuels, planetary exo-metallurgy for Moon/Mars/Venus, molten-salt PGE, polymer/DMAc loops, `Astralium`/`Aetherium Quiral` IV–LuV bridge, `Exo-SMD` + `Photonic` circuits EV–ZPM, 10 new HV–IV bees, 9×11×9 `Cryo-Fissile Reactor` with PUREX/TBP, Ad Astra cleanup, and exclusive `Kardashev Yield Amplifier` hatches with ≤99% mass conservation replacing GTNA's Output Boost).
 
 - **Clean-room plain Java:** Features inspired by other packs are written from scratch in plain Java (no Kotlin, no native code).
 - **Mixins before forks:** Prefer mixins over forking upstream mods; only fork if a mixin cannot fix a blocking defect and upstream rejects the fix.
