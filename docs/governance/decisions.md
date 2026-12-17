@@ -61,7 +61,8 @@ Active design rules that guide Type Omega development, grouped by topic. Only th
 - **Structure and size:** Quests are generated from `quests-src/` and target ~650 quests in Type 0 (`0.0`–`0.8` plus a dedicated Chemistry guide tab grouped by production line), with en_us, pt_br, and zh_cn translations.
 - **Layout and dependencies:** Chapters read top-to-bottom or follow GTO-style dependency layouts (with `Power Grid`, `Moon`, and `Fusion` as clean dependency trees). Every quest must be reachable against the pack's real recipes, checked automatically by `questgen.py check` and `layout_check.py`.
 - **Rewards and coins:** Quests grant pick-1-of-3 rewards and era-specific coins (such as Planetary Credits in Type 0) for basic same-tier convenience items—never tier-skipping items. End-of-chapter and megastructure milestones award Trofers trophies.
-- **Tools come back unbreakable:** quests that ask for a tool consume it and give the same tool back unbreakable. Ore tasks can take a tag (Item Filters), so any copper or tin ore counts (D-561).
+- **Tools come back unbreakable:** quests that ask for a tool consume it and give the same tool back unbreakable.
+- **Phoenix Chronicles replaces FTB Quests:** `phoenix_chronicles` (with bundled `PhoenixWiki`) replaces `ftbquests`, `certain_questing_additions`, `better_quest_popup`, and `itemfilters`; `questgen.py` emits `config/phoenix_chronicles/`.
 - **Corporate humour and planning:** Quest text pairs Monifactory-style explanations with dry corporate humour, and process-line quests include planner tips and flowcharts.
 
 ## Art
@@ -75,6 +76,7 @@ Active design rules that guide Type Omega development, grouped by topic. Only th
 ## Tooling
 
 - **No KubeJS shipped, none blocked:** all content lives in Java (TypeOmega Core, GTNA). KubeJS is not part of the pack, but nothing prevents players or servers from adding it to modify the pack.
+- **Draw Molecules removed:** `moldraw` is excluded from the pack.
 
 - **Clean-room plain Java:** Features inspired by other packs are written from scratch in plain Java (no Kotlin, no native code).
 - **Mixins before forks:** Prefer mixins over forking upstream mods; only fork if a mixin cannot fix a blocking defect and upstream rejects the fix.
