@@ -1,0 +1,1418 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Vision, governance and development guides for Type Omega">
+      
+      
+      
+        <link rel="canonical" href="https://type-omega.github.io/TypeOmega-Dev-Doc/governance/decisions/">
+      
+      
+        <link rel="prev" href="../../systems/kardashev-meter/">
+      
+      
+        <link rel="next" href="../releases/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Design rules - Type Omega Dev Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#design-rules" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Type Omega Dev Docs" class="md-header__button md-logo" aria-label="Type Omega Dev Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Type Omega Dev Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Design rules
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="cyan"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="cyan"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Type-Omega/TypeOmega-Dev-Doc" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Type-Omega/TypeOmega-Dev-Doc
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../vision/pillars/" class="md-tabs__link">
+          
+  
+  
+  Vision
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../systems/ae2/" class="md-tabs__link">
+          
+  
+  
+  Systems
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+  
+  Governance
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../development/setup/" class="md-tabs__link">
+          
+  
+  
+  Development
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Type Omega Dev Docs" class="md-nav__button md-logo" aria-label="Type Omega Dev Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Type Omega Dev Docs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Type-Omega/TypeOmega-Dev-Doc" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Type-Omega/TypeOmega-Dev-Doc
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vision
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vision
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vision/pillars/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pillars
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vision/tiers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tiers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vision/systems/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Systems
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Systems
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Systems
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systems/ae2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AE2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../systems/kardashev-meter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kardashev Meter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Governance
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Governance
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design rules
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design rules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#progression-and-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Progression and scope
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#machines-and-multiblocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Machines and multiblocks
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gtna" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GTNA
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ae2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AE2
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#chemistry" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chemistry
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recipe-viewer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recipe viewer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quests" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quests
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#art" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Art
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tooling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tooling
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../releases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Releases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Development
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Development
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../development/setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../development/typeomega-lib/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TypeOmega Lib
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../development/conventions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Code conventions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../development/gametests/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GameTests
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../development/performance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Performance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#progression-and-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Progression and scope
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#machines-and-multiblocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Machines and multiblocks
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gtna" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GTNA
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ae2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AE2
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#chemistry" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chemistry
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#recipe-viewer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recipe viewer
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quests" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quests
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#art" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Art
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tooling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tooling
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="design-rules">Design rules</h1>
+<p>Active design rules that guide Type Omega development, grouped by topic. Only the pack author approves changes to these rules; unapproved ideas live in the public <a href="https://github.com/Type-Omega/TypeOmega-Ideas">TypeOmega-Ideas</a> repository.</p>
+<h2 id="progression-and-scope">Progression and scope</h2>
+<ul>
+<li><strong>Current scope is Steam → HV:</strong> Finish, playtest, and polish Steam through HV first; everything after HV (EV, IV+, space expansion, and post-MAX eras) is long-term direction until HV has been played.</li>
+<li><strong>No ULV era and no magic:</strong> Progression starts at Primitive (<code>0.0</code>) and goes straight to Steam, LV, MV, HV, and beyond; magic mods, survival gates, research trees, and production-quota gates stay out.</li>
+<li><strong>Single difficulty mode:</strong> Every world uses one fixed balance (maintenance from LV, standard GTCEu recipe and machine settings, 1% catalyst wear, 100,000 world negentropy, extra regeneration above 15 food). There are no world-rule presets.</li>
+<li><strong>Kardashev progression and meter:</strong> Eras follow the Kardashev scale (<code>Type 0</code> = Steam–HV, <code>Type I</code> = EV–LuV, <code>Type II</code> = ZPM–UHV, <code>Type III</code> = UEV–UXV, <code>Type IV</code> = OpV–MAX, <code>Type Ω</code> = post-MAX). The Kardashev Meter tracks each team's 10-minute average EU/t (<code>8 EU/t = 0</code>, <code>EV = 1</code>, <code>ZPM = 2</code>, <code>UEV = 3</code>, <code>OpV = 4</code>, linear in <code>log4(EU/t)</code> in between, capped by megastructures).</li>
+<li><strong>Space and planetary access:</strong> Ad Astra handles early planets (the Moon in HV; Mars, Venus, and Mercury in EV+), while later planets and star systems belong to TypeOmega Core. A planet requires one physical visit before unlocking data/fragment automation; Nether access opens after landing on Mars, with heat survival gated by implant tier.</li>
+<li><strong>Early building and mining:</strong> Players start with FTB Ultimine and pick between Normal and Easy starting tool kits in <code>0.0</code>. The personal dimension (ModernSpace, Void/Superflat presets) unlocks in Steam, and early Overworld veins cover quartz, certus, barite, graphite, and base sulfides; ore veins are enlarged to 50–58 blocks at 0.5 density, with infinite bedrock ore and fluid veins.</li>
+<li><strong>Bees and crops:</strong> Agronomica is archived (its four crops live as Greenhouse recipes in TypeOmega Core). Productive Bees starts at LV with a slow LV Industrial Apiary (clamped at &gt;= 100 ticks per cycle, converting excess overclock into comb multipliers) and grows per tier; each comb opens like in GTNH (Centrifuge, Chemical Reactor Circuit 1 with Type Omega's acid ladder, or Extractor), with an optional Chemical Reactor Circuit 2 assisted-leaching route using <code>apiary_biosurfactant</code> (-38% acid, -25% time). Nutrient fluids, stackable durability-free frames (90% recoverable), <code>Royal Bee</code> byproducts, deterministic lineage grades (Mk I–III) + cloning, and the EV+ <strong>Apia-Core</strong> dome (O(unique species), 200-tick cycle, positive-only Biodiversity &amp; Symbiosis bonuses, and <code>colony_data_stick</code>) keep bees optional, AE2-friendly, and TPS-safe.</li>
+<li><strong>One pack across Java versions:</strong> Java 17 is the minimum supported version and Java 25 is recommended, using G1/Shenandoah on servers and small clients and generational ZGC on 8 GB+ clients.</li>
+</ul>
+<h2 id="machines-and-multiblocks">Machines and multiblocks</h2>
+<ul>
+<li><strong>Steam → HV uses existing machines:</strong> No custom chemistry multiblocks are added from Steam through HV (except the HV Rocket Assembler, HV Tokamak, National Dispatch Center, and Cosmodrome); chemistry runs in GTCEu and GTNA machines.</li>
+<li><strong>Early-game progression gates:</strong> The GTNA Steam Manufacturer is required for early LV components (vacuum tubes, resistors, LV circuits, LV motors, and LV hulls), and single-block machines are cut from tiered family hulls in a Stonecutter.</li>
+<li><strong>HV Tokamak:</strong> Produces 2 A (D-T) and 4 A (D-He3) of HV per tick across four HV Dynamo Hatches, rather than lump-sum cycles.</li>
+<li><strong>Massive processing from LV onward:</strong> Large processing multiblocks (such as the Large Furnace, Ore Processing Plant, and Plus factories) follow GTL Enhanced scaling and style traits, with GTNA's Universal Factory using shared-budget scaling (1 parallel at LV up to 128 at UV, capped at 4 threads).</li>
+<li><strong>Recipe threads and Output Boost:</strong> Recipe threads unlock in Type I via the Thread Hatch (except Steam machines with built-in threads and the capped Universal Factory). Output Boost is available from Type 0 (2× through MV, scaling up to 32× at UHV+) and multiplies EU/t or steam cost by the boost factor.</li>
+<li><strong>Megastructure rules:</strong> Voltage stops at MAX; post-MAX eras use separate mechanics and resources. Every megastructure has one clear role, an exclusive condition or product, a 65,536 parallel cap, no RNG on main products, no discounts on megastructure parts, and a controller mounted on a fixed phase-1 service deck.</li>
+<li><strong>Stars and Stellar Chamber:</strong> Stars are team-owned data (one home star plus up to six lit by the Interstellar System Creator). Linked megastructures share the star's manipulation budget via the Stellar Chamber (or run at 25% output on the home star without one).</li>
+<li><strong>Giant saplings (from GT Not Leisure, with permission):</strong> a Giant Oak Sapling (4 oak saplings + bone meal) grows a 5×5 oak trunk 25–39 blocks tall; the Giant Brickuoia Sapling (7 brick blocks + Giant Oak Sapling + bone meal) grows a brick trunk 50–124 blocks tall with clay leaves. Both grow in the world.</li>
+<li><strong>Steam pipe (from GTO, with permission):</strong> carries only steam, with no rate limit, straight to every machine on the net, and pulls steam from machines that do not output it. Recipe: steel fluid pipe, lead and zinc foils.</li>
+</ul>
+<h2 id="gtna">GTNA</h2>
+<ul>
+<li><strong>Architecture split:</strong> Shared utilities live in TypeOmega Lib, generic machines and large multiblocks live in GTNA, and Type Omega-specific progression, chemistry lines, and megastructures live in TypeOmega Core.</li>
+<li><strong>GTNA Steam multiblocks:</strong> Match GT: Not Leisure behaviour—recipes scale up to each machine's tier, bronze vs. all-steel parallels step via <code>[+]/[-]</code>, and steam overclocking runs 0–4 steps at 2 mB steam per EU.</li>
+<li><strong>Wireless networks:</strong> GTNA's wireless energy and steam networks operate per FTB team (migrating solo player networks automatically). Wireless steam hatches unlock in the Steam age via the Steam Manufacturer; energy wireless starts in HV with losses and becomes lossless in EV.</li>
+<li><strong>Nexus Terminal &amp; Engineering Console:</strong> Uses a scan → plan → execute architecture with batched ME extraction, per-tick placement, safe rollback on replacement, disassembly to ME/inventory, saved structures, and family-by-family tier swapping.</li>
+<li><strong>Universal Pipes &amp; Chargers:</strong> GTNA includes six-tier Universal Pipes (moving both items and fluids) and LV/MV Wireless Chargers covering loaded chunks with an upkeep cost.</li>
+<li><strong>Optional AE2 graph planner:</strong> Enabled in Type Omega via <code>ae2GraphPlanner</code> in <code>config/gtna/balance/machines.json</code> to optimize complex craft plans while letting AE2 execute jobs.</li>
+</ul>
+<h2 id="ae2">AE2</h2>
+<ul>
+<li><strong>Unlock timing:</strong> Basic AE2 (drives, controller, terminals, autocrafting, and processors in the LV Assembler) unlocks in LV (<code>0.2</code>). ExtendedAE parts (Assembler Matrix, large CPUs, extended providers, and P2P) unlock in HV.</li>
+<li><strong>Clean-room reimplementations:</strong> Tiered ME Interfaces (II–V), Tiered Acceleration Cards (II–V), ME Requestable Input Bus/Hatch, and automatic pattern upload on recipe transfer are implemented from scratch in TypeOmega Core (with the wireless ME network in GTNA), without depending on noncommercial mods.</li>
+</ul>
+<h2 id="chemistry">Chemistry</h2>
+<ul>
+<li><strong>One real route per base chemical:</strong> Competing GTCEu/GTNA direct shortcuts are removed while ore, distillation, and recycling by-products remain.</li>
+<li><strong>LV–HV catalytic chemistry:</strong> Reactions without a catalyst still work at 3× duration and 2× EU; catalysts wear into spent forms that regenerate at 90% recovery, and optional closed loops lose 5%.</li>
+<li><strong>Core lines:</strong></li>
+<li><strong>Steam:</strong> Wood retort and lime/flux chemistry; Coke Oven handles early wood charcoal.</li>
+<li><strong>LV–MV:</strong> Chlor-alkali, pig iron → arc steel, Bayer + Hall-Héroult aluminium, Contact sulfuric acid, Haber-Bosch + Ostwald nitric acid, Solvay loop, Pyrolyse Oven wood line, and electrolytic copper refining.</li>
+<li><strong>HV–EV:</strong> Syngas → methanol → formaldehyde → phenolic resin, Kroll titanium, borosilicate glass from boric acid, Zip-D (borane + desh) T2 rocket fuel, AOD argon-oxygen stainless steel, spodumene lithium, tungsten via ammonium paratungstate, and lunar rare earths (oxalate route).</li>
+<li><strong>No infinite water recycling loop:</strong> The infinite water cover cannot be recycled in the Arc Furnace or Macerator.</li>
+<li><strong>Piston takes any stone:</strong> the plain piston recipe uses the stone crafting tag instead of cobblestone only, like the plate pistons (D-560).</li>
+</ul>
+<h2 id="recipe-viewer">Recipe viewer</h2>
+<ul>
+<li><strong>NEI Features for JEI:</strong> EMI stays the main viewer; NEI Features for JEI (with JEI 15.59, the newest one that needs no extra library) brings GTNH-style bookmarks and crafting chains and replaces Crafting Chain (D-555, replacing D-257). Productive Bees' nests, hives and incubator are hidden in EMI, since bees live in the GT apiary.</li>
+<li><strong>AE2 facades hidden:</strong> facades and their recipes are hidden in EMI, as GregTech's already were (D-560).</li>
+<li><strong>Sophisticated tanks cost plates:</strong> bronze plates for the basic tank, copper/iron/gold/diamond plates for the upgrades (D-561).</li>
+</ul>
+<h2 id="quests">Quests</h2>
+<ul>
+<li><strong>Structure and size:</strong> Quests are generated from <code>quests-src/</code> and target ~650 quests in Type 0 (<code>0.0</code>–<code>0.8</code> plus a dedicated Chemistry guide tab grouped by production line), with en_us, pt_br, and zh_cn translations.</li>
+<li><strong>Layout and dependencies:</strong> Chapters read top-to-bottom or follow GTO-style dependency layouts (with <code>Power Grid</code>, <code>Moon</code>, and <code>Fusion</code> as clean dependency trees). Every quest must be reachable against the pack's real recipes, checked automatically by <code>questgen.py check</code> and <code>layout_check.py</code>.</li>
+<li><strong>Rewards and coins:</strong> Quests grant pick-1-of-3 rewards and era-specific coins (such as Planetary Credits in Type 0) for basic same-tier convenience items—never tier-skipping items. End-of-chapter and megastructure milestones award Trofers trophies.</li>
+<li><strong>Tools come back unbreakable:</strong> quests that ask for a tool consume it and give the same tool back unbreakable.</li>
+<li><strong>Phoenix Chronicles replaces FTB Quests:</strong> <code>phoenix_chronicles</code> (with bundled <code>PhoenixWiki</code>) replaces <code>ftbquests</code>, <code>certain_questing_additions</code>, <code>better_quest_popup</code>, and <code>itemfilters</code>; <code>questgen.py</code> emits <code>config/phoenix_chronicles/</code>.</li>
+<li><strong>Corporate humour and planning:</strong> Quest text pairs Monifactory-style explanations with dry corporate humour, and process-line quests include planner tips and flowcharts.</li>
+</ul>
+<h2 id="art">Art</h2>
+<ul>
+<li><strong>Author's art is preserved:</strong> Never replace the author's pixel art, textures, or custom models without approval.</li>
+<li><strong>Tooltips and guides:</strong> Multiblock tooltips use TypeOmega Lib's <code>MultiblockTooltip.builder()</code> in GTNH style (mechanics, modes, supported hatches, corporate humour line, and mod name—no structure dimensions, pollution line, or <code>Hold [LSHIFT]</code> prompt). Pressing <code>[G]</code> opens the machine's GuideOmega page.</li>
+<li><strong>Illustrated recipe screens:</strong> Recipe types use pixel-art backgrounds with integrated slots/tanks in TypeOmega Lib's <code>ui</code> module, shared between machine GUIs and EMI.</li>
+<li><strong>Megastructure rendering and UI:</strong> Megastructure controllers use TypeOmega Lib's <code>ToolWindow</code> theme (<code>OmegaCorp</code> codes like <code>OC-II-SLF</code>), with fixed world blocks and a single GPU mesh for moving parts, ray-traced black holes, and procedural stars.</li>
+<li><strong>Cryo-Fissile Reactor (D-569):</strong> The EV–IV reactor uses a 41×49×42 structure with 22,098 occupied positions including the controller and replaceable casings. Four cooling towers surround a central vessel with moving control rods, four rotating rings and blue Cherenkov light. Existing reactors must be rebuilt. The controller ID and recipes remain unchanged.</li>
+<li><strong>Chapter banners:</strong> Each progression chapter uses a pixel-art era banner and a 16×16 emblem icon derived from it.</li>
+</ul>
+<h2 id="tooling">Tooling</h2>
+<ul>
+<li><strong>No KubeJS shipped, none blocked:</strong> all content lives in Java (TypeOmega Core, GTNA). KubeJS is not part of the pack, but nothing prevents players or servers from adding it to modify the pack.</li>
+<li><strong>Draw Molecules removed:</strong> <code>moldraw</code> is excluded from the pack.</li>
+<li><strong>Signature HV–IV Chemistry, Photonics, Fission &amp; Kardashev Yield Amplifier (D-564):</strong> implemented Option 3 across HV–IV (Fluorine/Optical Silica 5%-loss loop, <code>CBD-Ω</code>/<code>HOG-Ω</code>/<code>Hypergolic-IV</code> fuels, planetary exo-metallurgy for Moon/Mars/Venus, molten-salt PGE, polymer/DMAc loops, <code>Astralium</code>/<code>Aetherium Quiral</code> IV–LuV bridge, <code>Exo-SMD</code> + <code>Photonic</code> circuits EV–ZPM, 10 new HV–IV bees, original 9×11×9 <code>Cryo-Fissile Reactor</code> (shape superseded by D-569) with PUREX/TBP, Ad Astra cleanup, and exclusive <code>Kardashev Yield Amplifier</code> hatches with ≤99% mass conservation replacing GTNA's Output Boost).</li>
+<li><strong>FTB Ultimine 128 blocks &amp; GregPacks (D-565):</strong> raised <code>ftbultimine-server.snbt</code> <code>max_blocks</code> to <code>128</code> to match D-545 veins, and replaced <code>sophisticatedbackpacks</code> with <code>gregpacks</code> 0.2.4 while keeping <code>sophisticatedstorage</code>.</li>
+<li>
+<p><strong>Clean-room GTO performance optimizations (D-566):</strong> kept <code>Fast Recipe Search 26.8.4</code> scoped to <code>vanilla</code> and left GTCEu <code>RecipeDB</code> untouched unless a JFR shows &gt;10% server-thread cost; adopted a clean-room <code>int[]</code> inverted resource index in <code>PlanOmega</code> (<code>RecipeIndex</code>); gated <code>TypeOmega-Lib</code> collections on ≥2 real consumers beating <code>fastutil 8.5.9</code>; and chose local descriptors over backporting <code>RegistryLib</code>.</p>
+</li>
+<li>
+<p><strong>Clean-room plain Java:</strong> Features inspired by other packs are written from scratch in plain Java (no Kotlin, no native code).</p>
+</li>
+<li><strong>Mixins before forks:</strong> Prefer mixins over forking upstream mods; only fork if a mixin cannot fix a blocking defect and upstream rejects the fix.</li>
+<li><strong>Java vs. KubeJS:</strong> New machines, materials, and recipes belong in Java (TypeOmega Core, GTNA, or TypeOmega Lib); KubeJS is reserved for removing or blocking recipes.</li>
+<li><strong>Dedicated QA and benchmarking:</strong> GameTest DSL, sweep tests, and performance benchmarks live in <code>Type-Omega/Omega-QA</code> (<code>omegaqa</code>, dev/CI only). All optimizations must be measured with <code>perf_bench.py</code> / <code>client_bench.py</code> and remain toggleable.</li>
+<li><strong>Small files and trilingual key comments:</strong> Keep Java classes under ~500 lines and test classes under ~800 lines. Write <code>// EN:</code>, <code>// PT:</code>, <code>// ZH:</code> comments only at non-obvious rules, balance numbers, or workarounds.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Type Omega team
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "search.highlight", "content.code.copy", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
