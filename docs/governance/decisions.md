@@ -72,6 +72,7 @@ Active design rules that guide Type Omega development, grouped by topic. Only th
 - **Illustrated recipe screens:** Recipe types use pixel-art backgrounds with integrated slots/tanks in TypeOmega Lib's `ui` module, shared between machine GUIs and EMI.
 - **Megastructure rendering and UI:** Megastructure controllers use TypeOmega Lib's `ToolWindow` theme (`OmegaCorp` codes like `OC-II-SLF`), with fixed world blocks and a single GPU mesh for moving parts, ray-traced black holes, and procedural stars.
 - **Cryo-Fissile Reactor (D-569):** The EV–IV reactor uses a 41×49×42 structure with 22,098 occupied positions including the controller and replaceable casings. Four cooling towers surround a central vessel with moving control rods, four rotating rings and blue Cherenkov light. Existing reactors must be rebuilt. The controller ID and recipes remain unchanged.
+- **Star Lifter Auréola R1 (D-570):** The five-phase refit spans 283 × 219 × 295 blocks. The controller and its eight hatch positions are built into the static equatorial ring. A TOMM v2 exoskeleton follows the frame, and phase-gated plasma streams trace the stellar extraction and refining stages. Existing Star Lifters need to be rebuilt around the new pattern.
 - **Chapter banners:** Each progression chapter uses a pixel-art era banner and a 16×16 emblem icon derived from it.
 
 ## Tooling
