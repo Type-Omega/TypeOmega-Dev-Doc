@@ -5,6 +5,7 @@ Active design rules that guide Type Omega development, grouped by topic. Only th
 ## Progression and scope
 
 - **Current scope is Steam → HV:** Finish, playtest, and polish Steam through HV first; everything after HV (EV, IV+, space expansion, and post-MAX eras) is long-term direction until HV has been played.
+- **Feature freeze (D-575)** New features at every tier are on hold until Steam through HV is complete, including the Moon. Bug fixes, testing, translations, documentation and polish continue.
 - **No ULV era and no magic:** Progression starts at Primitive (`0.0`) and goes straight to Steam, LV, MV, HV, and beyond; magic mods, survival gates, research trees, and production-quota gates stay out.
 - **Single difficulty mode:** Every world uses one fixed balance (maintenance from LV, standard GTCEu recipe and machine settings, 1% catalyst wear, 100,000 world negentropy, extra regeneration above 15 food). There are no world-rule presets.
 - **Kardashev progression and meter:** Eras follow the Kardashev scale (`Type 0` = Steam–HV, `Type I` = EV–LuV, `Type II` = ZPM–UHV, `Type III` = UEV–UXV, `Type IV` = OpV–MAX, `Type Ω` = post-MAX). The Kardashev Meter tracks each team's 10-minute average EU/t (`8 EU/t = 0`, `EV = 1`, `ZPM = 2`, `UEV = 3`, `OpV = 4`, linear in `log4(EU/t)` in between, capped by megastructures).

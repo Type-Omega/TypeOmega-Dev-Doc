@@ -2,6 +2,7 @@
 
 !!! note "Current scope"
     We are finishing **Steam → HV** first: played, polished, translated and released as a public test build. The EV, IV+ and era rows below are long-term direction, not planned work.
+    New features at all tiers are on hold through this milestone, which includes reaching the Moon in HV (D-575).
 
 The full roadmap exists as a guide; a tier is only polished after the previous one has been played. Each chapter is drawn as a flowchart and approved before any quest is written.
 
