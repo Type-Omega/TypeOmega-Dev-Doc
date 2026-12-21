@@ -19,7 +19,7 @@ Community: [Discord](https://discord.gg/TW5vugknk5) · questions, bug reports an
 
 | Repository | Role |
 | --- | --- |
-| [TypeOmega](https://github.com/Type-Omega/TypeOmega) | The modpack: configs, KubeJS, quests, manifest |
+| [TypeOmega](https://github.com/Type-Omega/TypeOmega) | The modpack: configs, Slate quests, manifest |
 | [TypeOmegaCore](https://github.com/Type-Omega/TypeOmegaCore) | Core mod: pack machines, chemistry slices, megastructures |
 | [GregTech-Nexus-Addon](https://github.com/Type-Omega/GregTech-Nexus-Addon) | GTNA: large machines, Nexus energy network, endgame multiblocks |
 | [Agronomica](https://github.com/Type-Omega/Agronomica) | Crop breeding mod (early development) |

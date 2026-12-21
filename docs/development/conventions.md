@@ -27,6 +27,6 @@ These rules apply to every mod in the organisation.
 
 ## Content
 
-- Content (machines, recipes, materials) lives in Java. KubeJS only removes or blocks recipes.
+- Shipped machines, recipes and recipe removals belong in Java (Core or GTNA). KubeJS is not shipped; players can install it for their own changes.
 - Multiblock tooltips use `MultiblockTooltip.builder()` of TypeOmega Lib in the GTNH layout, without a structure section or a pollution line; only the modes and the "Supports ...!" line are read from the GTCEu pattern by `GtceuPatterns`, and nothing hides behind Shift.
 - The author's textures and art are never replaced without the author's approval.

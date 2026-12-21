@@ -59,11 +59,11 @@ Active design rules that guide Type Omega development, grouped by topic. Only th
 
 ## Quests
 
-- **Structure and size:** Quests are generated from `quests-src/` and target ~650 quests in Type 0 (`0.0`–`0.8` plus a dedicated Chemistry guide tab grouped by production line), with en_us, pt_br, and zh_cn translations.
-- **Layout and dependencies:** Chapters read top-to-bottom or follow GTO-style dependency layouts (with `Power Grid`, `Moon`, and `Fusion` as clean dependency trees). Every quest must be reachable against the pack's real recipes, checked automatically by `questgen.py check` and `layout_check.py`.
+- **Structure and size:** The historical target was ~650 quests in Type 0 (`0.0`–`0.8` plus a dedicated Chemistry guide tab grouped by production line), with en_us, pt_br, and zh_cn translations.
+- **Layout and dependencies:** Chapters read top-to-bottom or follow GTO-style dependency layouts (with `Power Grid`, `Moon`, and `Fusion` as clean dependency trees). Validate the shipped book with `python3 tools/qa_slate_dev.py`; pass `--registry` with a matching export to check item references. Neither check proves survival reachability.
 - **Rewards and coins:** Quests grant pick-1-of-3 rewards and era-specific coins (such as Planetary Credits in Type 0) for basic same-tier convenience items—never tier-skipping items. End-of-chapter and megastructure milestones award Trofers trophies.
 - **Tools come back unbreakable:** quests that ask for a tool consume it and give the same tool back unbreakable.
-- **Phoenix Chronicles replaces FTB Quests:** `phoenix_chronicles` (with bundled `PhoenixWiki`) replaces `ftbquests`, `certain_questing_additions`, `better_quest_popup`, and `itemfilters`; `questgen.py` emits `config/phoenix_chronicles/`.
+- **Historical transition (D-563):** `phoenix_chronicles` (with bundled `PhoenixWiki`) replaced `ftbquests`, `certain_questing_additions`, `better_quest_popup`, and `itemfilters`; the legacy generator emits `config/phoenix_chronicles/`. The current test pack ships **Slate**. Edit `config/slate/quests/`, keep `quests-src/` and all three locales aligned, and follow the [pack contribution guide](https://github.com/Type-Omega/TypeOmega/blob/6c243de2cc4568f4fb56779cb5b1810781a8c8f6/CONTRIBUTING.md). Do not run the legacy generator to update Slate.
 - **Corporate humour and planning:** Quest text pairs Monifactory-style explanations with dry corporate humour, and process-line quests include planner tips and flowcharts.
 
 ## Art
@@ -91,6 +91,5 @@ Active design rules that guide Type Omega development, grouped by topic. Only th
 
 - **Clean-room plain Java:** Features inspired by other packs are written from scratch in plain Java (no Kotlin, no native code).
 - **Mixins before forks:** Prefer mixins over forking upstream mods; only fork if a mixin cannot fix a blocking defect and upstream rejects the fix.
-- **Java vs. KubeJS:** New machines, materials, and recipes belong in Java (TypeOmega Core, GTNA, or TypeOmega Lib); KubeJS is reserved for removing or blocking recipes.
 - **Dedicated QA and benchmarking:** GameTest DSL, sweep tests, and performance benchmarks live in `Type-Omega/Omega-QA` (`omegaqa`, dev/CI only). All optimizations must be measured with `perf_bench.py` / `client_bench.py` and remain toggleable.
 - **Small files and trilingual key comments:** Keep Java classes under ~500 lines and test classes under ~800 lines. Write `// EN:`, `// PT:`, `// ZH:` comments only at non-obvious rules, balance numbers, or workarounds.
