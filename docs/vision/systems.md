@@ -3,6 +3,10 @@
 !!! note "Current scope"
     The pack is currently finishing **Steam → HV**. Systems beyond HV are long-term direction.
 
+## Multiblock design
+
+The block structure should reveal the load path and work area from a distance. At the controller, players should see how the machinery attaches and reach its interfaces. Moving parts and effects should stay aligned with the blocks under occlusion, rain and fog (D-576).
+
 ## Resources
 
 - Resource wells with purity, found by probe and worked by miners per tier.
